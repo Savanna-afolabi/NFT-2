@@ -1,0 +1,99 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --Soft-blue: hsl(215, 51%, 70%);
+  --Cyan: hsl(178, 100%, 50%);
+  --Very-dark-blue-body: hsl(217, 54%, 11%);
+  --Very-dark-blue-main: hsl(216, 50%, 16%);
+  --Very-dark-blue-text: hsl(215, 32%, 27%);
+  --White: hsl(0, 0%, 100%);
+  --font-family: "Outfit", sans-serif;
+}
+body,
+html {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+body {
+  background-color: var(--Very-dark-blue-body);
+  font-family: var(--font-family);
+}
+main {
+  max-width: 350px;
+  min-height: 75%;
+  background-color: var(--Very-dark-blue-main);
+  padding: 1.5rem;
+  border-radius: 10px;
+}
+#cube {
+  width: 95%;
+  align-self: center;
+  display: flex;
+  justify-self: center;
+  border-radius: 20px;
+}
+#jules {
+  width: 30px;
+  border: var(--White) 1px solid;
+  border-radius: 15px;
+}
+
+h3 {
+  font-family: var(--font-family);
+  font-weight: 600;
+  color: var(--White);
+}
+h4 {
+  font-family: var(--font-family);
+  font-weight: 300;
+  color: var(--Soft-blue);
+}
+label {
+  color: var(--Cyan);
+  font-family: var(--font-family);
+}
+#div-1 {
+  display: flex;
+  flex-direction: column;
+  padding-top: 15px;
+  gap: 20px;
+}
+#div-2 {
+  display: flex;
+  padding-top: 15px;
+  gap: 5px;
+}
+#div-3 {
+  display: flex;
+  padding-top: 15px;
+  gap: 5px;
+  align-items: center;
+}
+#div-4 {
+  padding-top: 20px;
+}
+.section-2 {
+  display: flex;
+  gap: 100px;
+  border-bottom: 1px var(--Soft-blue) solid;
+  padding-bottom: 20px;
+}
+
+#clock {
+  size: 5px;
+}
+#span {
+  color: var(--White);
+  font-weight: 400;
+}
+#div-3-h4 {
+  padding-left: 15px;
+}
